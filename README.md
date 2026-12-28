@@ -10,7 +10,9 @@
 
 | 选择供应商、型号和推理强度 | 查看每一轮的结论、证据和文件行号 |
 | :---: | :---: |
-| [![模型选择器：按供应商筛选，可检查未授权型号](<./docs/images/model-picker.png>)](<./docs/images/model-picker.png>) | [![两轮验收记录：首轮需修复，第二轮通过并命中文件第 1 行](<./docs/images/report.png>)](<./docs/images/report.png>) |
+| [![模型选择器：按供应商筛选，可检查未授权型号](<<img width="674" height="658" alt="model-picker" src="https://github.com/user-attachments/assets/d9c1f87e-8389-4785-8823-60ea5aa86ca8" />
+>) | [![两轮验收记录：首轮需修复，第二轮通过并命中文件第 1 行](<<img width="674" height="784" alt="report" src="https://github.com/user-attachments/assets/7fa1a7f3-8137-47c4-ac20-4e0ef2510dfe" />
+>) |
 
 *截图来自本地模拟供应商。右图的 8 次派发是两轮「规划 → 执行 1 → 执行 2 → 验收」，不是 8 次计费请求。*
 
