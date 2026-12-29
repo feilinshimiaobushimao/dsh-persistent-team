@@ -1,0 +1,48 @@
+{
+  "name": "dsh-persistent-team",
+  "version": "2.0.0",
+  "description": "持续任务 · 原会话续跑、跨模型分工、盲审与文件验收",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.5.0-0",
+    "node": ">=24.9.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "engine.js",
+    "evidence.js",
+    "conversation.js",
+    "workflow.js",
+    "compat.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "test"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "zod": "4.4.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

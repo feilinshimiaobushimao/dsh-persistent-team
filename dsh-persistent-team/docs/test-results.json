@@ -1,0 +1,248 @@
+{
+  "plugin": "dsh-persistent-team@2.0.0",
+  "sha256": "98531604f8e8281c1dfc5f68d0a4c0911165f033a9f207acdf21692fdc7615ce",
+  "unitTests": 56,
+  "modelType": "deterministic local mock adapters",
+  "browser": "Chromium, DSH Web",
+  "web": [
+    {
+      "version": "0.2.2-rc.1",
+      "permission": "frozen",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.2-rc.2",
+      "permission": "frozen",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.2-rc.3",
+      "permission": "frozen",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.2-rc.4",
+      "permission": "frozen",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.2-rc.5",
+      "permission": "frozen",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.3-alpha.2",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.3-alpha.3",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.2.3-alpha.4",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-alpha.1",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-rc.1",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-rc.2",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-rc.3",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-rc.4",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.3.0-rc.5",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.4.0-alpha.1",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.4.0-alpha.2",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.4.0-alpha.3",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    },
+    {
+      "version": "0.4.0-rc.1",
+      "permission": "live",
+      "cases": 21,
+      "parallel": true,
+      "browser": "pass",
+      "restart": "pass",
+      "uiStages": 8
+    }
+  ],
+  "desktopHost": {
+    "version": "0.2.2-rc.1",
+    "cases": 21,
+    "parallel": true
+  },
+  "expected": {
+    "old": "done",
+    "query": "done",
+    "wrong": "paused",
+    "stale": "paused",
+    "handoff": "done",
+    "teamquestion": "done",
+    "blind": "done",
+    "stall": "paused",
+    "chatstop": "paused",
+    "revised": "done",
+    "after": "paused",
+    "nochild": "paused",
+    "retry": "done",
+    "skill": "done",
+    "review": "done",
+    "teamwrong": "paused",
+    "denywrite": "done",
+    "produce": "done",
+    "continue": "done",
+    "cancel": "stopped",
+    "inline": "paused"
+  },
+  "extras": {
+    "migration": {
+      "source": "1.1.0 on DSH 0.2.2-rc.1",
+      "verifiedTargets": [
+        "0.2.2-rc.1",
+        "0.3.0-rc.5",
+        "0.4.0-rc.1"
+      ]
+    },
+    "armedAndBlockedChatRestart": [
+      "0.2.2-rc.1",
+      "0.4.0-rc.1"
+    ],
+    "parentOnly": [
+      "0.2.2-rc.1",
+      "0.4.0-rc.1"
+    ],
+    "narrowBrowserAndCandidateExport": [
+      "0.2.2-rc.1",
+      "0.4.0-rc.1"
+    ],
+    "revokedAndRestored": [
+      "0.3.0-rc.5",
+      "0.4.0-rc.1"
+    ],
+    "ssr": {
+      "host": "0.3.0-rc.5",
+      "plugin": "dsh-persistent-ssr@0.1.11",
+      "sameSession": "blocked while SSR active",
+      "afterOff": "done",
+      "separateSession": "done"
+    },
+    "examples": {
+      "host": "0.4.0-rc.1",
+      "criterion": "sampleCount >= 60",
+      "run": {
+        "value": 62,
+        "state": "done"
+      },
+      "shortfall": {
+        "value": 45,
+        "gap": 15,
+        "state": "paused"
+      }
+    }
+  },
+  "excluded": {
+    "0.2.3-alpha.1": "dsh -V failed before plugin load: missing EntryValidationError export"
+  }
+}

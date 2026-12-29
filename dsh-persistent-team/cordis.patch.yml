@@ -1,0 +1,4 @@
+- insert:
+    - id: persistent-team
+      name: dsh-persistent-team
+
