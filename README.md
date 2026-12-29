@@ -4,11 +4,11 @@
 
 主模型准备结束任务时，Persistent Team 会核对验收证据，提醒它补做遗漏的检查。遇到可修复的问题，可以在时间和轮次上限内再试一轮。你可以随时追问进度、补充要求或暂停。
 
-[安装包 v2.0.0](downloads/dsh-persistent-team-2.0.0.tgz) · [手册](docs/guide.md) · [试跑示例](examples/README.md) · [兼容性](docs/verification.md) · [MIT](LICENSE)
+[安装包 v2.0.0](dsh-persistent-team/downloads/dsh-persistent-team-2.0.0.tgz) · [手册](dsh-persistent-team/docs/guide.md) · [试跑示例](dsh-persistent-team/examples/README.md) · [兼容性](dsh-persistent-team/docs/verification.md) · [MIT](LICENSE)
 
 ## 安装与快速开始
 
-1. 下载 [`dsh-persistent-team-2.0.0.tgz`](downloads/dsh-persistent-team-2.0.0.tgz)。如果打开的是 GitHub 文件页，点 **Download raw file**。请保留安装包，无需解压。
+1. 下载 [`dsh-persistent-team-2.0.0.tgz`](dsh-persistent-team/downloads/dsh-persistent-team-2.0.0.tgz)。如果打开的是 GitHub 文件页，点 **Download raw file**。请保留安装包，无需解压。
 2. 打开 DSH 的 **插件 → 添加插件 → 安装第三方插件**，填入安装包的绝对路径。安装后按提示应用变更或重启 DSH。
 3. 打开已有的标准模式会话，选一个支持工具调用的模型，单独发送下面的命令。
 
@@ -28,7 +28,7 @@
 `/pt on 30` 只用当前主模型，最多 3 轮、30 分钟，从启用时开始计时。**每次启用只跟进一项任务。** 一轮可能多次调用模型，实际费用取决于供应商和用量。
 
 > [!NOTE]
-> 从 1.1.0 升级前，请先暂停任务、导出报告并备份。升级后可在原会话确认进度再继续。旧版无法读取新版任务记录。详见[升级说明](docs/guide.md#upgrade)。
+> 从 1.1.0 升级前，请先暂停任务、导出报告并备份。升级后可在原会话确认进度再继续。旧版无法读取新版任务记录。详见[升级说明](dsh-persistent-team/docs/guide.md#upgrade)。
 
 ## 选择协作方式
 
@@ -46,9 +46,9 @@
 <details>
 <summary>查看分工面板与模型选择器</summary>
 
-![主模型统筹分工，分别设置规划、执行和验收模型](docs/images/collab.png)
+![主模型统筹分工，分别设置规划、执行和验收模型](dsh-persistent-team/docs/images/collab.png)
 
-![按供应商和型号选择模型，为每个角色设置推理强度](docs/images/picker.png)
+![按供应商和型号选择模型，为每个角色设置推理强度](dsh-persistent-team/docs/images/picker.png)
 
 </details>
 
@@ -57,9 +57,9 @@
 <details>
 <summary>查看授权指引与旧会话关联窗口</summary>
 
-![授权窗口显示供应商、模型 ID 和设置步骤](docs/images/guide.png)
+![授权窗口显示供应商、模型 ID 和设置步骤](dsh-persistent-team/docs/images/guide.png)
 
-![固定授权的旧会话可关联一个配套会话](docs/images/legacy.png)
+![固定授权的旧会话可关联一个配套会话](dsh-persistent-team/docs/images/legacy.png)
 
 </details>
 
@@ -67,7 +67,7 @@
 
 假设你要求至少 60 个样本。模型说已经达标，报告里却只有 45 个，任务会怎样？
 
-把仓库里的 [`examples`](examples/) 目录作为 DSH 工作区打开，单独发送 `/pt on 5`。就绪后，把下面的内容作为**同一条消息**发送。
+把仓库里的 [`examples`](dsh-persistent-team/examples/) 目录作为 DSH 工作区打开，单独发送 `/pt on 5`。就绪后，把下面的内容作为**同一条消息**发送。
 
 ```text
 只读 reports/shortfall.json，禁止修改。
@@ -77,9 +77,9 @@
 
 插件从 DSH 原生 `read` 工具读到的完整报告里提取 `sampleCount`，验收时再核对文件版本。实际值为 **45，差 15**，即使模型说已经达标，插件也会拦下这次提交。下图将轮次上限设为 1，便于观察暂停状态。
 
-![未达标的验收记录，实际 45，要求至少 60，相差 15](docs/images/below.png)
+![未达标的验收记录，实际 45，要求至少 60，相差 15](dsh-persistent-team/docs/images/below.png)
 
-想看通过的情况，可以结束这次试跑，点「沿用模型新建任务」，再把两处文件名改成 [`run.json`](examples/reports/run.json)。这份报告的实际值为 **62**。[查看通过时的面板](docs/images/done.png) · [配置多个指标](docs/guide.md#metrics)
+想看通过的情况，可以结束这次试跑，点「沿用模型新建任务」，再把两处文件名改成 [`run.json`](dsh-persistent-team/examples/reports/run.json)。这份报告的实际值为 **62**。[查看通过时的面板](dsh-persistent-team/docs/images/done.png) · [配置多个指标](dsh-persistent-team/docs/guide.md#metrics)
 
 支持顶层 JSON 数字和独占一行的 `字段名: 数值`，可比较至少、至多和等于。文件内容达标仍需结合报告的生成过程判断，插件无法单凭一份报告核实原始数据。
 
@@ -102,7 +102,7 @@
 
 ## 兼容性与开发
 
-2.0.0 已在 **18 个 DSH Web 构建**及 **0.2.2-rc.1 桌面宿主**上测试，最高实测 Web 版本为 `0.4.0-rc.1`。测试使用真实 DSH 和文件工具，模型回复由本地模拟供应商提供。受测版本、已知例外和测试边界见[验证报告](docs/verification.md)。
+2.0.0 已在 **18 个 DSH Web 构建**及 **0.2.2-rc.1 桌面宿主**上测试，最高实测 Web 版本为 `0.4.0-rc.1`。测试使用真实 DSH 和文件工具，模型回复由本地模拟供应商提供。受测版本、已知例外和测试边界见[验证报告](dsh-persistent-team/docs/verification.md)。
 
 在仓库根目录使用 Node.js 24.9.0 或更高版本运行测试和打包。
 
@@ -112,7 +112,7 @@ npm test
 npm pack
 ```
 
-[任务调度](engine.js) · [对话续跑](conversation.js) · [文件验收](evidence.js) · [版本适配](compat.js) · [插件界面](client.js)
+[任务调度](dsh-persistent-team/engine.js) · [对话续跑](dsh-persistent-team/conversation.js) · [文件验收](dsh-persistent-team/evidence.js) · [版本适配](dsh-persistent-team/compat.js) · [插件界面](dsh-persistent-team/client.js)
 
 ## 许可与致谢
 
